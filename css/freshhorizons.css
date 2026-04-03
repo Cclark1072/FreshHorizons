@@ -1,0 +1,878 @@
+/*--------------------------------------------------------------
+# Header
+---------------------------------------------------------------*/
+#header {
+  padding: 30px 0;
+  height: 92px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  transition: all 0.5s;
+  z-index: 997;
+}
+
+#header #logo {
+  float: left;
+}
+
+#header #logo h1 {
+  font-size: 36px;
+  margin: 0;
+  padding: 6px 0;
+  line-height: 1;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+#header #logo h1 a, #header #logo h1 a:hover {
+  color: #fff;
+}
+
+#header #logo img {
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  #header #logo h1 {
+    font-size: 26px;
+  }
+  #header #logo img {
+    max-height: 40px;
+  }
+}
+
+#header.header-fixed {
+  background: rgba(52, 59, 64, 0.9);
+  padding: 20px 0;
+  height: 72px;
+  transition: all 0.5s;
+}
+
+
+/*--------------------------------------------------------------
+# Creative Introduction
+--------------------------------------------------------------*/
+
+#creative-intro {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/Becoming-Her.jpg") fixed center center;
+  background-size: cover;
+  padding: 200px 0 6% 0;
+}
+
+#creative-intro .cta-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  padding-left: 290px;
+  text-align: center;
+}
+
+#creative-intro .cta-text {
+  color: #fff;
+  padding-left: 280px;
+  text-align: center;
+}
+
+#horizons-name {
+  font-family: 'Cinzel', serif;
+  font-size: 55px; /* Example of additional styling */
+}
+
+/*---------- Buttons -------------*/
+.btn-info-service {
+    color: #fff;
+	background-color: rgba(0, 89, 101, 0.9);
+	border-color: rgba(0, 89, 101, 0.9);
+}
+
+/*--------- The Three Boxes ----------*/
+
+.breakheight {
+	height: 400px;
+}
+
+
+/*--------------------------------------------------------------
+# Introduction Section
+--------------------------------------------------------------*/
+#introduc {
+  background-size: cover;
+  margin-top: 1%;
+  height: 700px !important;
+}
+
+@media (max-width: 768px) {
+	#introduc {
+	    height: fit-content !important;
+	}
+}
+
+#introduc .box {
+  padding: 50px 20px;
+  margin-bottom: 50px;
+  text-align: center;
+  border: 1px solid #e6e6e6;
+  height: 200px;
+  position: relative;
+  border-color: #40949E;
+  border-radius: 5px;
+  border-width: 2px;
+}
+
+#introduc .icon {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - 36px);
+  transition: 0.2s;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  width: 72px;
+  height: 72px;
+  background: #b28c9b;
+}
+
+#introduc .icon a {
+  display: inline-block;
+}
+
+#introduc .icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#introduc .box:hover .icon {
+  background: #fff;
+  border: 2px solid #b28c9b;
+}
+
+#introduc .box:hover .icon i {
+  color: #b28c9b;
+}
+
+#introduc .box:hover .icon a {
+  color: #b28c9b;
+}
+
+#introduc .title {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#introduc .title a {
+  color: #111;
+}
+
+#introduc .description {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+#introduc .beginning {
+  padding: 60px 0 60px 0;
+}
+
+#introduc .myportfolio {
+  padding: 100px 0 0px 0;
+}
+
+.btn-info-service {
+    color: #fff;
+	border-color: rgba(0, 89, 101, 0.9);
+	background-color: rgba(0, 131, 141, 0.9);
+}
+
+/*---------- Section Header and Description -------------*/
+#introduc .section-header .section-title {
+  font-size: 32px;
+  color: #111;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+#introduc .section-header .section-description {
+  text-align: center;
+  padding-bottom: 40px;
+  color: #999;
+}
+
+#introduc .section-header .corevalues {
+	margin-bottom: auto!important;
+}
+
+#introduc .row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: 10px;
+    margin-left: 12px;
+}
+
+
+/*--------------------------------------------------------------
+# Blogs: Lifestyle, Tech & Film
+--------------------------------------------------------------*/
+
+#blog-intro {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/Butterfly-Rising.jpg") fixed center center;
+  background-size: cover;
+  padding: 140px 0 120px 0;
+}
+
+#blog-intro .cta-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  padding-left: 290px;
+  text-align: center;
+}
+
+#blog-intro .cta-text {
+  color: #fff;
+  padding-left: 280px;
+  text-align: center;
+}
+
+#blog-intro .whyworkme {
+	margin-top: -20px;
+	margin-left: 10%;
+	color: #ffffff;
+	text-align: justify;
+    font-family: 'Josefin Slab', serif;
+    font-weight: 400;
+    font-size: 28px;
+	content-align: center;
+}
+
+#blog-intro {
+  background-size: cover;
+  padding: 80px 0 10px 0;
+  margin-top: -10%;
+}
+
+#blog-intro-portfolio {  background-size: cover;
+  padding: 80px 0 100px 0;
+  margin-top: -10%;
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/Becoming-Her.jpg") fixed center center;
+}
+
+/*-------- iPhone --------*/
+@media only screen and (max-width: 600px) {
+	#blog-intro-portfolio {
+	  background-size: cover;
+	  padding: 80px 0 100px 0;
+	  margin-top: 200%;
+	}
+}
+
+/*-------- iPad --------*/
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+	#blog-intro-portfolio {
+	  background-size: cover;
+	  padding: 80px 0 100px 0;
+	  margin-top: 200%;
+	}
+	
+	.col-md-6 {
+	  -webkit-box-flex: 20;
+	  -ms-flex: 0 0 50%;
+	  flex: 0 0 100%;
+	  max-width: 100%;
+	}
+}
+
+#blog-intro .box {
+  padding: 50px 20px;
+  margin-bottom: 100px;
+  text-align: center;
+  height: 200px;
+  position: relative;
+}
+
+#blog-intro .icon {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - 36px);
+  transition: 0.2s;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  width: 72px;
+  height: 72px;
+}
+
+#blog-intro .icon a {
+  display: inline-block;
+}
+
+#blog-intro .icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#blog-intro .box:hover .icon {
+  background: #fff;
+  border: 2px solid #FFD700;
+}
+
+#blog-intro .box:hover .icon i {
+  color: #FFD700;
+}
+
+#blog-intro .box:hover .icon a {
+  color: #FFD700;
+}
+
+#blog-intro .title {
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#blog-intro .title a {
+  color: #111;
+}
+
+#blog-intro .description {
+  font-size: 22px;
+  line-height: 24px;
+}
+
+#blog-intro .beginning {
+  padding: 100px 0 60px 0;
+}
+
+#blog-intro .thriveblog {
+  padding: 80px 0 0x 0 !important;
+  padding-top: 80px;
+}
+#blog-intro .thrivemagazine {
+  padding: 60px 0 0x 0 !important;
+}
+
+
+/*--------------------------------------------------------------
+# Foundation Section
+--------------------------------------------------------------*/
+#foundation {
+  background: #f7f7f7;
+  padding: 80px 0;
+  height: 850px;
+}
+
+#foundation .foundation-container .background {
+  min-height: 580px;
+  background: url("../images/FreshHorizonsLogo-2.png") center top no-repeat;
+  border-radius: 58px !important;
+}
+
+#foundation .foundation-container .title {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+#foundation .foundation-container p {
+  line-height: 26px;
+}
+
+#foundation .foundation-container p:last-child {
+  margin-bottom: 0;
+}
+
+#foundation .foundation-container .icon-box {
+  background-size: cover;
+  padding: 0 0 30px 0;
+}
+
+#foundation .foundation-container .icon-box .icon {
+  float: left;
+  background: #fff;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  border-radius: 50%;
+  border: 2px solid #955D53;
+}
+
+#foundation .foundation-container .icon-box .icon i {
+  font-size: 24px;
+}
+
+#foundation .foundation-container .icon-box .title {
+  margin-left: 80px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.titlenew {
+  margin-left: 80px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  font-size: 18px;
+  text-transform: uppercase;
+  color: #2C3843;
+}
+
+#foundation .foundation-container .icon-box .title a {
+  color: #111;
+}
+
+#foundation .foundation-container .icon-box .description {
+  margin-left: 80px;
+  line-height: 24px;
+  font-size: 14px;
+  color: #2C3843;
+}
+
+#foundation .foundation-container .img-txt {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  line-height: 24px;
+  font-size: 24px;
+  color: rgba(149, 93, 83, 0.3);
+}
+
+@media (max-width: 768px) {
+	#foundation {
+	    padding-top: 62px;
+	    height: fit-content;
+	}
+	
+	#foundation .foundation-container .content {
+	    padding-top: 40px;
+	}
+	
+  	#foundation .foundation-container .title {
+    	padding-top: 15px;
+  	}
+}
+
+
+/*--------------------------------------------------------------
+# Blog Intro Portfolio Section
+--------------------------------------------------------------*/
+
+#blog-intro-portfolio .icon-white i{
+  font-size: 44px;
+  color: #FFFFFF;
+}
+
+#blog-intro-portfolio .socialmedia {
+	margin-left: 30%;
+	margin-right: 2%;
+}
+
+
+/*--------------------------------------------------------------
+# Career Pivot Sesciton
+--------------------------------------------------------------*/
+#pivot {
+  background: #f7f7f7;
+  background-size: cover;
+  margin-top: -10%;
+}
+
+@media (max-width: 768px) {
+	#pivot {
+	    height: fit-content !important;
+	}
+}
+
+#pivot .box {
+  padding: 50px 20px;
+  margin-bottom: 50px;
+  text-align: center;
+  border: 1px solid #e6e6e6;
+  height: 200px;
+  position: relative;
+  border-color: #000080;
+  border-radius: 5px;
+  border-width: 2px;
+}
+
+#pivot .icon {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - 36px);
+  transition: 0.2s;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  width: 72px;
+  height: 72px;
+  background: #000080;
+}
+
+#pivot .icon a {
+  display: inline-block;
+}
+
+#pivot .icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#pivot .box:hover .icon {
+  background: #fff;
+  border: 2px solid #FFD700;
+}
+
+#pivot .box:hover .icon i {
+  color: #FFD700;
+}
+
+#pivot .box:hover .icon a {
+  color: #FFD700;
+}
+
+#pivot .title {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#pivot .title a {
+  color: #111;
+}
+
+#pivot .description {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+#pivot .beginning {
+  padding: 60px 0 60px 0;
+}
+
+#pivot .myportfolio {
+  padding: 100px 0 0px 0;
+}
+
+.btn-info-service {
+    color: #fff;
+	background-color: rgba(0, 89, 101, 0.9);
+	border-color: rgba(0, 89, 101, 0.9);
+}
+
+/*---------- Section Header and Description -------------*/
+#pivot .section-header .section-title {
+  font-size: 32px;
+  color: #111;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+#pivot .section-header .section-description {
+  text-align: center;
+  padding-bottom: 40px;
+  color: #999;
+}
+
+#pivot .section-header .corevalues {
+	margin-bottom: auto!important;
+}
+
+#pivot .row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: 10px;
+    margin-left: 12px;
+}
+
+
+
+/*--------------------------------------------------------------
+# Collaborate Introduction
+--------------------------------------------------------------*/
+
+#collab-intro {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/2ccreative-bkgrnd.jpg") fixed center center;
+  background-size: cover;
+  padding: 140px 0 120px 0;
+}
+
+#collab-intro .cta-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  padding-left: 290px;
+  text-align: center;
+}
+
+#collab-intro .cta-text {
+  color: #fff;
+  padding-left: 280px;
+  text-align: center;
+}
+
+#collab-intro .whyworkme {
+	margin-top: -20px;
+	margin-left: 10%;
+	color: #ffffff;
+	text-align: justify;
+    font-family: 'Josefin Slab', serif;
+    font-weight: 400;
+    font-size: 28px;
+	content-align: center;
+}
+
+/*--------- The Three Boxes ----------*/
+.breakheight {
+	height: 80%;
+}
+
+#collab-intro {
+  background-size: cover;
+  padding: 80px 0 10px 0;
+  margin-top: -10%;
+}
+
+#collab-intro-portfolio {
+  background-size: cover;
+  padding: 80px 0 100px 0;
+  margin-top: -10%;
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("../images/2ccreative-bkgrnd.jpg") fixed center center;
+}
+
+/*-------- iPhone --------*/
+@media only screen and (max-width: 600px) {
+	#collab-intro-portfolio {
+	  background-size: cover;
+	  padding: 80px 0 100px 0;
+	  margin-top: 200%;
+	}
+}
+
+/*-------- iPad --------*/
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+	#collab-intro-portfolio {
+	  background-size: cover;
+	  padding: 80px 0 100px 0;
+	  margin-top: 200%;
+	}
+	
+	.col-md-6 {
+	  -webkit-box-flex: 20;
+	  -ms-flex: 0 0 50%;
+	  flex: 0 0 100%;
+	  max-width: 100%;
+	}
+}
+
+#collab-intro .box {
+  padding: 50px 20px;
+  margin-bottom: 100px;
+  text-align: center;
+  height: 200px;
+  position: relative;
+}
+
+#collab-intro .icon {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - 36px);
+  transition: 0.2s;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  width: 72px;
+  height: 72px;
+  background: #000080;
+}
+
+#collab-intro .icon a {
+  display: inline-block;
+}
+
+#collab-intro .icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#collab-intro .box:hover .icon {
+  background: #fff;
+  border: 2px solid #FFD700;
+}
+
+#collab-intro .box:hover .icon i {
+  color: #FFD700;
+}
+
+#collab-intro .box:hover .icon a {
+  color: #FFD700;
+}
+
+#collab-intro .title {
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#collab-intro .title a {
+  color: #111;
+}
+
+#collab-intro .description {
+  font-size: 22px;
+  line-height: 24px;
+}
+
+#collab-intro .beginning {
+  padding: 100px 0 60px 0;
+}
+
+
+/*--------------------------------------------------------------
+# Work History Section
+--------------------------------------------------------------*/
+#work-history {
+  background: aliceblue;
+  background-size: cover;
+  padding: 80px 0 60px 0;
+}
+
+#work-history .box {
+  padding: 50px 20px;
+  margin-bottom: 50px;
+  text-align: center;
+  border: 1px solid #e6e6e6;
+  height: 200px;
+  position: relative;
+  background: #fafafa;
+}
+
+#work-history .icon {
+  position: absolute;
+  top: -36px;
+  left: calc(50% - 36px);
+  transition: 0.2s;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  width: 72px;
+  height: 72px;
+  background: #000080;
+}
+
+#work-history .icon a {
+  display: inline-block;
+}
+
+#work-history .icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#work-history .box:hover .icon {
+  background: #fff;
+  border: 2px solid #FFD700;
+}
+
+#work-history .box:hover .icon i {
+  color: #FFD700;
+}
+
+#work-history .box:hover .icon a {
+  color: #FFD700;
+}
+
+#work-history .title {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#work-history .title a {
+  color: #111;
+}
+
+#work-history .description {
+  font-size: 14px;
+  line-height: 24px;
+}
+
+
+/*--------------------------------------------------------------
+# Footer
+---------------------------------------------------------------*/
+#footer {
+  background: rgba(161, 77, 49, 0.9);
+  padding: 30px 0;
+  color: #fff;
+  font-size: 14px;
+}
+
+#footer .copyright {
+  text-align: center;
+}
+
+#footer .credits {
+  padding-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.footer-joinme {
+	text-align: center;
+}
+
+#footer h1 {
+	font-family: 'Josefin Slab', serif;
+	font-weight: 400;
+	margin: 0 0 20px 0;
+	padding: 0;
+	font-size: 62px;
+	background: linear-gradient(to right, #FFFFFF, #C78C53 80%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+
